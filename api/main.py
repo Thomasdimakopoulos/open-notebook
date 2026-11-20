@@ -28,6 +28,8 @@ from api.routers import (
 from api.routers import commands as commands_router
 from open_notebook.database.async_migrate import AsyncMigrationManager
 
+import utils.transport
+import utils.session
 # Import commands to register them in the API process
 try:
 
